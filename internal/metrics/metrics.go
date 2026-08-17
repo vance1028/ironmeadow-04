@@ -47,7 +47,7 @@ func MaxDrawdown(wealth []float64) float64 {
 			peak = w
 		}
 		if peak > 0 {
-			if dd := (peak - w) / w; dd > maxDD {
+			if dd := (peak - w) / peak; dd > maxDD {
 				maxDD = dd
 			}
 		}
