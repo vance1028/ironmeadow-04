@@ -1,0 +1,9 @@
+.git
+.gitignore
+**/*_test.go
+.goldalloc-checkpoint
+*.out
+*.md
+!README.md
+Dockerfile
+.dockerignore
